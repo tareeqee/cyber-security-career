@@ -52,6 +52,12 @@ Foundations → Identity Security → Cloud Security → Web/API Security → Ph
 
 Daily routine: 1 hour learning, 1 hour lab, 45 minutes project, 15 minutes notes. Every week produces proof.
 
+## Cyber Security Dashboard
+
+I built a premium SEC-OPS command-center dashboard to run this career system: overview with progress and KPIs, today's mission, the full 180-day roadmap with daily status and notes, a weekly tracker, 52 Linux/Kali tools and 72 company-level tools with priority and status, reports, and settings. Progress is real saved data, never dummy numbers.
+
+The public web version of the dashboard is in [index.html](index.html) in this repository and opens in any browser through GitHub Pages.
+
 ## Repository Guide
 
 - [english/](english/) — English roadmap and tools map for companies and recruiters
